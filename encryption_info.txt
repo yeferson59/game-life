@@ -1,0 +1,11 @@
+=== INFORMACIÓN DE ENCRIPTACIÓN ===
+Fecha: 2025-06-24 13:06:09
+Semilla inicial: -3927690447470056403
+Generaciones simuladas: 100
+Tamaño del tablero: 50x50
+Longitud del texto: 66 caracteres
+Longitud de la clave: 2500 bytes
+
+Texto original: Hola mundo, este es mi mensaje secreto usando el Juego de la Vida!
+
+Texto encriptado: 486f6d60216d756e656f2d2165737465206573206d69206d656e73616a65207364637364756e217473616e646f20656c204a7565676f206465206c61215769646021

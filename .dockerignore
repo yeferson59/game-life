@@ -1,0 +1,5 @@
+*
+!/analytics.go
+!/cryptography.go
+!/main.go
+!/go.mod
